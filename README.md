@@ -11,7 +11,7 @@ Open to junior full-stack and distributed-systems roles, remote or in Algeria.
 
 ## Featured work
 
-### NeuroEdgeFlow: adaptive edge-cloud inference (Master's thesis)
+### [NeuroEdgeFlow](https://github.com/Yasser-VL/NeuroEdgeFlow): adaptive edge-cloud inference (Master's thesis)
 
 A system that decides at runtime whether to run real-time object detection on an edge device or offload it to the cloud, based on live network and device telemetry.
 
