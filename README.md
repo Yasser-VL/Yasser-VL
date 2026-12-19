@@ -32,9 +32,9 @@ The adaptive policy delivers **+164.7% throughput over always-cloud** at roughly
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**ecommerce-microservices**](https://github.com/Yasser-VL/ecommerce-microservices) | E-commerce backend as six microservices behind an Nginx gateway, with JWT auth and Redis pub/sub events | FastAPI, Docker Compose, Redis, Nginx |
-| [**mongodb-query-lab**](https://github.com/Yasser-VL/mongodb-query-lab) | Interactive MongoDB training lab: query and aggregation playground, tutorial and quiz over a sample dataset | Node.js, Express, MongoDB |
-| [**attendance-management-system**](https://github.com/Yasser-VL/attendance-management-system) | Attendance-management platform with role-based accounts for students, teachers and department heads | Django, DRF, MySQL |
+| [**Ecommerce-Microservices**](https://github.com/Yasser-VL/Ecommerce-Microservices) | E-commerce backend as six microservices behind an Nginx gateway, with JWT auth and Redis pub/sub events | FastAPI, Docker Compose, Redis, Nginx |
+| [**Mongodb-Query-Lab**](https://github.com/Yasser-VL/Mongodb-Query-Lab) | Interactive MongoDB training lab: query and aggregation playground, tutorial and quiz over a sample dataset | Node.js, Express, MongoDB |
+| [**Attendance-Management**](https://github.com/Yasser-VL/Attendance-Management) | Attendance-management platform with role-based accounts for students, teachers and department heads | Django, DRF, MySQL |
 
 ---
 
