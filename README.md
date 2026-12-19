@@ -32,8 +32,8 @@ The adaptive policy delivers **+164.7% throughput over always-cloud** at roughly
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Cose-Tp**](https://github.com/Yasser-VL/Cose-Tp) | E-commerce backend as six microservices behind an Nginx gateway, with JWT auth and Redis pub/sub events | FastAPI, Docker Compose, Redis, Nginx |
-| [**BIDA-Project**](https://github.com/Yasser-VL/BIDA-Project) | Course-management platform with an interactive MongoDB query lab, tutorial and quiz | Node.js, Express, MongoDB |
+| [**ecommerce-microservices**](https://github.com/Yasser-VL/ecommerce-microservices) | E-commerce backend as six microservices behind an Nginx gateway, with JWT auth and Redis pub/sub events | FastAPI, Docker Compose, Redis, Nginx |
+| [**mongodb-query-lab**](https://github.com/Yasser-VL/mongodb-query-lab) | Interactive MongoDB training lab: query and aggregation playground, tutorial and quiz over a sample dataset | Node.js, Express, MongoDB |
 | [**Ntic-Present**](https://github.com/Yasser-VL/Ntic-Present) | Attendance-management platform with role-based accounts for students, teachers and department heads | Django, DRF, MySQL |
 
 ---
