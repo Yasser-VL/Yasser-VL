@@ -50,6 +50,7 @@ The adaptive policy delivers **+164.7% throughput over always-cloud** at roughly
 | **Front end** | HTML, CSS, JavaScript, EJS templates |
 | **Practices** | Git, REST API design, JWT authentication, rate limiting, network emulation and benchmarking |
 
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
 ---
 
 ## Currently
